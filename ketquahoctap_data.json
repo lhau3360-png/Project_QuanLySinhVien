@@ -1,0 +1,32 @@
+[
+  {
+    "maSinhVien": "SV001",
+    "maHocPhan": "HP001",
+    "maHocKy": "HK12024",
+    "diemThanhPhan": 8.0,
+    "diemCuoiKy": 7.5,
+    "diemHe10": 7.7,
+    "diemHe4": 3.0,
+    "ketQua": "Đạt"
+  },
+  {
+    "maSinhVien": "SV001",
+    "maHocPhan": "HP001",
+    "maHocKy": "HK12024",
+    "diemThanhPhan": 8.0,
+    "diemCuoiKy": 7.5,
+    "diemHe10": 7.7,
+    "diemHe4": 3.0,
+    "ketQua": "Đạt"
+  },
+  {
+    "maSinhVien": "SV001",
+    "maHocPhan": "HP001",
+    "maHocKy": "HK12024",
+    "diemThanhPhan": 8.0,
+    "diemCuoiKy": 7.5,
+    "diemHe10": 7.7,
+    "diemHe4": 3.0,
+    "ketQua": "Đạt"
+  }
+]

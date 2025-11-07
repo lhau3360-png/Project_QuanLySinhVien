@@ -1,0 +1,16 @@
+[
+  {
+    "maSinhVien": "SV001",
+    "khoaHoc": "CNTT",
+    "namNhapHoc": 2020,
+    "diemTBTL": 3.0,
+    "tongTinChiTichLuy": 0,
+    "tinhTrang": "Đang học",
+    "CCCD": "001",
+    "hoTen": "Nguyễn Văn A",
+    "ngaySinh": "2002-01-15",
+    "diaChi": "Hà Nội",
+    "soDienThoai": "0901",
+    "email": "a@mail.com"
+  }
+]

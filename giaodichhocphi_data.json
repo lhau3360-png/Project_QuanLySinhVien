@@ -1,0 +1,34 @@
+[
+  {
+    "maGiaoDich": "GD001",
+    "maSinhVien": "SV001",
+    "maHocKy": "HK12024",
+    "soTien": 5000000.0,
+    "loaiGiaoDich": "Công nợ",
+    "thoiGianGiaoDich": "2025-11-06T16:41:26.9986783"
+  },
+  {
+    "maGiaoDich": "GD002",
+    "maSinhVien": "SV001",
+    "maHocKy": "HK12024",
+    "soTien": -3000000.0,
+    "loaiGiaoDich": "Nộp",
+    "thoiGianGiaoDich": "2025-11-06T16:41:27.000754"
+  },
+  {
+    "maGiaoDich": "GD001",
+    "maSinhVien": "SV001",
+    "maHocKy": "HK12024",
+    "soTien": 5000000.0,
+    "loaiGiaoDich": "Công nợ",
+    "thoiGianGiaoDich": "2025-11-06T16:48:33.2161401"
+  },
+  {
+    "maGiaoDich": "GD002",
+    "maSinhVien": "SV001",
+    "maHocKy": "HK12024",
+    "soTien": -3000000.0,
+    "loaiGiaoDich": "Nộp",
+    "thoiGianGiaoDich": "2025-11-06T16:48:33.2195016"
+  }
+]
