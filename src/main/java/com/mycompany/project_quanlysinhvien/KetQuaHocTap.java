@@ -36,6 +36,14 @@ public class KetQuaHocTap {
     public void hienThiKetQua() {
         System.out.println("Hoc phan: " + maHocPhan + " | Diem 10: " + String.format("%.1f", diemHe10) + " | Điểm 4: " + diemHe4);
     }
+    public double tinhDiemTongKet() {
+        double tongKet = (this.diemThanhPhan * 0.4) + (this.diemCuoiKy * 0.6);
+        
+        // Cập nhật thuộc tính diemHe10 (Làm tròn 2 chữ số thập phân)
+        this.diemHe10 = Math.round(tongKet * 100.0) / 100.0; 
+        
+        return this.diemHe10;
+    }
     
     public String getMaSinhVien() { return maSinhVien; }
     public void setMaSinhVien(String maSinhVien) { this.maSinhVien = maSinhVien; }

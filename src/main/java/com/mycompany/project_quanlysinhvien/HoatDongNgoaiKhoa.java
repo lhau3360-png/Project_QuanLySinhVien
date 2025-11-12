@@ -1,15 +1,6 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.mycompany.project_quanlysinhvien;
 
-/**
- *
- * @author LENOVO
- */
-
-public class HoatDongNgoaiKhoa{
+public class HoatDongNgoaiKhoa {
     
     // Thuộc tính dùng làm Khóa Chính
     private String maHoatDong; 
@@ -17,6 +8,7 @@ public class HoatDongNgoaiKhoa{
     // Mã tham chiếu (Association Key)
     private String maSinhVien; 
     private String maHocKy;
+    
     // Thông tin hoạt động
     private String tenCLB;
     private String viTri; // Ví dụ: "Thành viên", "Trưởng nhóm", "Ban chủ nhiệm"
@@ -25,14 +17,20 @@ public class HoatDongNgoaiKhoa{
     // Kết quả tính toán
     private int diemCong; 
 
-    // Constructor đầy đủ
-    public HoatDongNgoaiKhoa(String maHoatDong, String maSinhVien, String tenCLB, String viTri, int thoiGianThamGia, int diemCong) {
+    // Constructor đầy đủ - ĐÃ THÊM MAHOCKY
+    public HoatDongNgoaiKhoa(String maHoatDong, String maSinhVien, String maHocKy, String tenCLB, String viTri, int thoiGianThamGia, int diemCong) {
         this.maHoatDong = maHoatDong;
         this.maSinhVien = maSinhVien;
+        this.maHocKy = maHocKy;
         this.tenCLB = tenCLB;
         this.viTri = viTri;
         this.thoiGianThamGia = thoiGianThamGia;
         this.diemCong = diemCong;
+    }
+    
+    // Constructor không có điểm cộng (để tính tự động)
+    public HoatDongNgoaiKhoa(String maHoatDong, String maSinhVien, String maHocKy, String tenCLB, String viTri, int thoiGianThamGia) {
+        this(maHoatDong, maSinhVien, maHocKy, tenCLB, viTri, thoiGianThamGia, 0);
     }
     
     // ------------------- LOGIC & HIỂN THỊ --------------------
@@ -62,7 +60,6 @@ public class HoatDongNgoaiKhoa{
     public int getDiemCong() { return diemCong; }
     public void setDiemCong(int diemCong) { this.diemCong = diemCong; }
 
-    public String getMaHocKy() {
-        return maHocKy;
-    }
+    public String getMaHocKy() { return maHocKy; }
+    public void setMaHocKy(String maHocKy) { this.maHocKy = maHocKy; }
 }

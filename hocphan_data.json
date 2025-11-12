@@ -1,9 +1,72 @@
 [
   {
     "maHocPhan": "HP001",
-    "tenHocPhan": "Lập trình OOP",
+    "tenHocPhan": "Lập trình Hướng đối tượng",
     "soTinChi": 3,
     "khoaQuanLy": "CNTT",
     "laMonBatBuoc": true
+  },
+  {
+    "maHocPhan": "HP002",
+    "tenHocPhan": "Cấu trúc Dữ liệu và Giải thuật",
+    "soTinChi": 3,
+    "khoaQuanLy": "CNTT",
+    "laMonBatBuoc": true
+  },
+  {
+    "maHocPhan": "HP003",
+    "tenHocPhan": "Toán rời rạc",
+    "soTinChi": 2,
+    "khoaQuanLy": "Khoa Cơ bản",
+    "laMonBatBuoc": true
+  },
+  {
+    "maHocPhan": "HP004",
+    "tenHocPhan": "Kinh tế vi mô",
+    "soTinChi": 3,
+    "khoaQuanLy": "Kinh tế",
+    "laMonBatBuoc": false
+  },
+  {
+    "maHocPhan": "HP005",
+    "tenHocPhan": "Giải phẫu học",
+    "soTinChi": 4,
+    "khoaQuanLy": "Y học",
+    "laMonBatBuoc": true
+  },
+  {
+    "maHocPhan": "HP006",
+    "tenHocPhan": "Cơ sở Dữ liệu",
+    "soTinChi": 3,
+    "khoaQuanLy": "CNTT",
+    "laMonBatBuoc": true
+  },
+  {
+    "maHocPhan": "HP007",
+    "tenHocPhan": "Lý luận Chính trị",
+    "soTinChi": 2,
+    "khoaQuanLy": "Khoa Cơ bản",
+    "laMonBatBuoc": true
+  },
+  {
+    "maHocPhan": "HP008",
+    "tenHocPhan": "Nhập môn Du lịch",
+    "soTinChi": 2,
+    "khoaQuanLy": "Du lịch",
+    "laMonBatBuoc": false
+  },
+  {
+    "maHocPhan": "HP009",
+    "tenHocPhan": "Mạng máy tính",
+    "soTinChi": 3,
+    "khoaQuanLy": "CNTT",
+    "laMonBatBuoc": true
+  },
+  {
+    "maHocPhan": "HP010",
+    "tenHocPhan": "Quản trị Học viện",
+    "soTinChi": 4,
+    "khoaQuanLy": "Quản trị",
+    "laMonBatBuoc": false
   }
 ]

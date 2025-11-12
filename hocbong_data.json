@@ -1,0 +1,90 @@
+[
+  {
+    "maHocBong": "HB2023_XS01",
+    "maSinhVien": "SV005",
+    "maHocKy": "HK12023",
+    "tenHocBong": "Học bổng Xuất sắc",
+    "giaTri": 5000000.0,
+    "ngayCap": "2023-12-15"
+  },
+  {
+    "maHocBong": "HB2023_G01",
+    "maSinhVien": "SV008",
+    "maHocKy": "HK12023",
+    "tenHocBong": "Học bổng Giỏi",
+    "giaTri": 3000000.0,
+    "ngayCap": "2023-12-15"
+  },
+  {
+    "maHocBong": "HB2023_K01",
+    "maSinhVien": "SV001",
+    "maHocKy": "HK12023",
+    "tenHocBong": "Học bổng Khá",
+    "giaTri": 1500000.0,
+    "ngayCap": "2023-12-20"
+  },
+  {
+    "maHocBong": "HB2024_G02",
+    "maSinhVien": "SV001",
+    "maHocKy": "HK22024",
+    "tenHocBong": "Học bổng Giỏi",
+    "giaTri": 3000000.0,
+    "ngayCap": "2024-06-30"
+  },
+  {
+    "maHocBong": "HB2023_K02",
+    "maSinhVien": "SV002",
+    "maHocKy": "HK12023",
+    "tenHocBong": "Học bổng Khá",
+    "giaTri": 1500000.0,
+    "ngayCap": "2023-12-15"
+  },
+  {
+    "maHocBong": "HB2024_XS02",
+    "maSinhVien": "SV005",
+    "maHocKy": "HK22024",
+    "tenHocBong": "Học bổng Xuất sắc",
+    "giaTri": 5000000.0,
+    "ngayCap": "2024-06-30"
+  },
+  {
+    "maHocBong": "HB2023_K03",
+    "maSinhVien": "SV006",
+    "maHocKy": "HK12023",
+    "tenHocBong": "Học bổng Khá",
+    "giaTri": 1500000.0,
+    "ngayCap": "2023-11-01"
+  },
+  {
+    "maHocBong": "HB2024_G03",
+    "maSinhVien": "SV008",
+    "maHocKy": "HK12024",
+    "tenHocBong": "Học bổng Giỏi",
+    "giaTri": 3000000.0,
+    "ngayCap": "2024-12-15"
+  },
+  {
+    "maHocBong": "HB2024_K04",
+    "maSinhVien": "SV010",
+    "maHocKy": "HK22024",
+    "tenHocBong": "Học bổng Khá",
+    "giaTri": 1500000.0,
+    "ngayCap": "2024-06-30"
+  },
+  {
+    "maHocBong": "HB2024_XS03",
+    "maSinhVien": "SV005",
+    "maHocKy": "HK12024",
+    "tenHocBong": "Học bổng Xuất sắc",
+    "giaTri": 5000000.0,
+    "ngayCap": "2024-11-05"
+  },
+  {
+    "maHocBong": "HB2021_BALLS",
+    "maSinhVien": "SV011",
+    "maHocKy": "HK12021",
+    "tenHocBong": "Học Bổng Ăn Chuối Nhiều Nhất Năm",
+    "giaTri": 6.9E21,
+    "ngayCap": "2025-11-09"
+  }
+]

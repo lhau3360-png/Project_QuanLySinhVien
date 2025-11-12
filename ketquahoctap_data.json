@@ -2,31 +2,111 @@
   {
     "maSinhVien": "SV001",
     "maHocPhan": "HP001",
-    "maHocKy": "HK12024",
-    "diemThanhPhan": 8.0,
+    "maHocKy": "HK12021",
+    "diemThanhPhan": 3.0,
     "diemCuoiKy": 7.5,
-    "diemHe10": 7.7,
-    "diemHe4": 3.0,
+    "diemHe10": 5.7,
+    "diemHe4": 2.0,
     "ketQua": "Đạt"
   },
   {
     "maSinhVien": "SV001",
-    "maHocPhan": "HP001",
-    "maHocKy": "HK12024",
-    "diemThanhPhan": 8.0,
-    "diemCuoiKy": 7.5,
-    "diemHe10": 7.7,
-    "diemHe4": 3.0,
+    "maHocPhan": "HP002",
+    "maHocKy": "HK12021",
+    "diemThanhPhan": 9.0,
+    "diemCuoiKy": 8.8,
+    "diemHe10": 8.88,
+    "diemHe4": 4.0,
     "ketQua": "Đạt"
   },
   {
     "maSinhVien": "SV001",
+    "maHocPhan": "HP003",
+    "maHocKy": "HK22022",
+    "diemThanhPhan": 7.0,
+    "diemCuoiKy": 4.5,
+    "diemHe10": 5.5,
+    "diemHe4": 2.0,
+    "ketQua": "Đạt"
+  },
+  {
+    "maSinhVien": "SV004",
     "maHocPhan": "HP001",
-    "maHocKy": "HK12024",
-    "diemThanhPhan": 8.0,
-    "diemCuoiKy": 7.5,
-    "diemHe10": 7.7,
+    "maHocKy": "HK12023",
+    "diemThanhPhan": 4.0,
+    "diemCuoiKy": 3.0,
+    "diemHe10": 3.4,
+    "diemHe4": 0.0,
+    "ketQua": "Không đạt"
+  },
+  {
+    "maSinhVien": "SV004",
+    "maHocPhan": "HP004",
+    "maHocKy": "HK12023",
+    "diemThanhPhan": 5.5,
+    "diemCuoiKy": 5.0,
+    "diemHe10": 5.2,
+    "diemHe4": 2.0,
+    "ketQua": "Đạt"
+  },
+  {
+    "maSinhVien": "SV005",
+    "maHocPhan": "HP002",
+    "maHocKy": "HK12021",
+    "diemThanhPhan": 10.0,
+    "diemCuoiKy": 9.9,
+    "diemHe10": 9.94,
+    "diemHe4": 4.0,
+    "ketQua": "Đạt"
+  },
+  {
+    "maSinhVien": "SV008",
+    "maHocPhan": "HP005",
+    "maHocKy": "HK12021",
+    "diemThanhPhan": 9.5,
+    "diemCuoiKy": 9.0,
+    "diemHe10": 9.2,
+    "diemHe4": 4.0,
+    "ketQua": "Đạt"
+  },
+  {
+    "maSinhVien": "SV010",
+    "maHocPhan": "HP006",
+    "maHocKy": "HK22022",
+    "diemThanhPhan": 6.0,
+    "diemCuoiKy": 6.0,
+    "diemHe10": 6.0,
+    "diemHe4": 2.5,
+    "ketQua": "Đạt"
+  },
+  {
+    "maSinhVien": "SV010",
+    "maHocPhan": "HP007",
+    "maHocKy": "HK22022",
+    "diemThanhPhan": 7.0,
+    "diemCuoiKy": 8.0,
+    "diemHe10": 7.6,
     "diemHe4": 3.0,
+    "ketQua": "Đạt"
+  },
+  {
+    "maSinhVien": "SV010",
+    "maHocPhan": "HP008",
+    "maHocKy": "HK22022",
+    "diemThanhPhan": 4.0,
+    "diemCuoiKy": 4.0,
+    "diemHe10": 4.0,
+    "diemHe4": 0.0,
+    "ketQua": "Không đạt"
+  },
+  {
+    "maSinhVien": "SV011",
+    "maHocPhan": "HP069",
+    "maHocKy": "HK12021",
+    "diemThanhPhan": 6.9,
+    "diemCuoiKy": 6.9,
+    "diemHe10": 6.9,
+    "diemHe4": 2.5,
     "ketQua": "Đạt"
   }
 ]

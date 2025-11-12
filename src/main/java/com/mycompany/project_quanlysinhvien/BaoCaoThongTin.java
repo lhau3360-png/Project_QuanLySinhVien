@@ -8,27 +8,27 @@ package com.mycompany.project_quanlysinhvien;
  *
  * @author LENOVO
  */
+import java.io.FileWriter;
+import java.io.IOException;
+import java.io.PrintWriter;
 import java.util.List;
 import java.util.Map;
 import java.util.HashMap;
 
 public class BaoCaoThongTin implements IBaoCao {
     
-    // Khai báo các lớp phụ thuộc
     private QuanLySinhVien quanLySinhVien;
     private QuanLyHocVu quanLyHocVu;
     private DichVuTinhDiem dichVuTinhDiem;
-    private XuLyDuLieu xuLyDuLieu; // Để xuất file
+    private XuLyDuLieu xuLyDuLieu; 
 
-    // Constructor: Nhận các lớp phụ thuộc
+    // Constructor
     public BaoCaoThongTin(QuanLySinhVien qlsv, QuanLyHocVu qlhv, DichVuTinhDiem dvtd, XuLyDuLieu xldl) {
         this.quanLySinhVien = qlsv;
         this.quanLyHocVu = qlhv;
         this.dichVuTinhDiem = dvtd;
         this.xuLyDuLieu = xldl;
     }
-
-    // ---------------------- TRIỂN KHAI PHƯƠNG THỨC BÁO CÁO -----------------------
 
     @Override
     public String taoBaoCaoKetQuaHocTap(String maSV) {
@@ -74,8 +74,16 @@ public class BaoCaoThongTin implements IBaoCao {
 
     @Override
     public boolean xuatFileBaoCao(String noiDungBaoCao, String tenFile) {
-        // Có thể sử dụng XuLyDuLieu để ghi String ra file (cần thêm method trong XuLyDuLieu)
-        // Hiện tại, chúng ta có thể dùng Writer/FileWriter trực tiếp hoặc đơn giản là trả về true/false
-        return true; 
+        String duongDanFile = tenFile + ".txt";
+        
+        try (PrintWriter writer = new PrintWriter(new FileWriter(duongDanFile))) {          
+            // Ghi toàn bộ chuỗi nội dung báo cáo vào file
+            writer.print(noiDungBaoCao);         
+            System.out.println("-> [SUCCESS] Đã xuất báo cáo thành công ra file: " + duongDanFile);
+            return true;         
+        } catch (IOException e) {
+            System.err.println("-> [ERROR] Lỗi khi xuất báo cáo ra file " + duongDanFile + ": " + e.getMessage());
+            return false;
+        }
     }
 }

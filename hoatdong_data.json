@@ -1,0 +1,92 @@
+[
+  {
+    "maHoatDong": "HD001",
+    "maSinhVien": "SV001",
+    "maHocKy": "HK12021",
+    "tenCLB": "CLB Tình nguyện",
+    "viTri": "Trưởng nhóm",
+    "thoiGianThamGia": 6,
+    "diemCong": 15
+  },
+  {
+    "maHoatDong": "HD002",
+    "maSinhVien": "SV001",
+    "maHocKy": "HK22022",
+    "tenCLB": "CLB Kỹ thuật",
+    "viTri": "Thành viên",
+    "thoiGianThamGia": 3,
+    "diemCong": 5
+  },
+  {
+    "maHoatDong": "HD003",
+    "maSinhVien": "SV005",
+    "maHocKy": "HK12021",
+    "tenCLB": "CLB Tin học",
+    "viTri": "Ban chủ nhiệm",
+    "thoiGianThamGia": 12,
+    "diemCong": 20
+  },
+  {
+    "maHoatDong": "HD004",
+    "maSinhVien": "SV008",
+    "maHocKy": "HK12023",
+    "tenCLB": "Đội máu",
+    "viTri": "Trưởng nhóm",
+    "thoiGianThamGia": 4,
+    "diemCong": 15
+  },
+  {
+    "maHoatDong": "HD005",
+    "maSinhVien": "SV008",
+    "maHocKy": "HK12023",
+    "tenCLB": "CLB Y học",
+    "viTri": "Thành viên",
+    "thoiGianThamGia": 6,
+    "diemCong": 5
+  },
+  {
+    "maHoatDong": "HD006",
+    "maSinhVien": "SV010",
+    "maHocKy": "HK22022",
+    "tenCLB": "CLB Kỹ thuật",
+    "viTri": "Trưởng nhóm",
+    "thoiGianThamGia": 8,
+    "diemCong": 15
+  },
+  {
+    "maHoatDong": "HD007",
+    "maSinhVien": "SV004",
+    "maHocKy": "HK12023",
+    "tenCLB": "Hội Sinh viên",
+    "viTri": "Thành viên BCH",
+    "thoiGianThamGia": 5,
+    "diemCong": 10
+  },
+  {
+    "maHoatDong": "HD008",
+    "maSinhVien": "SV003",
+    "maHocKy": "HK12021",
+    "tenCLB": "Đội thể thao",
+    "viTri": "Thành viên",
+    "thoiGianThamGia": 2,
+    "diemCong": 5
+  },
+  {
+    "maHoatDong": "HD009",
+    "maSinhVien": "SV005",
+    "maHocKy": "HK22024",
+    "tenCLB": "CLB Khởi nghiệp",
+    "viTri": "Trưởng nhóm",
+    "thoiGianThamGia": 3,
+    "diemCong": 15
+  },
+  {
+    "maHoatDong": "HD010",
+    "maSinhVien": "SV010",
+    "maHocKy": "HK12024",
+    "tenCLB": "Tình nguyện Mùa hè xanh",
+    "viTri": "Thành viên",
+    "thoiGianThamGia": 1,
+    "diemCong": 5
+  }
+]

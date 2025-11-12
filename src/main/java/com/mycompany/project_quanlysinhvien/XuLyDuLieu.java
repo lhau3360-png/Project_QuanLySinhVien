@@ -43,7 +43,7 @@ public class XuLyDuLieu{
             gson.toJson(danhSach, writer);
             return true;
         } catch (IOException e) {
-            System.err.println("Lỗi ghi file " + fileName + ": " + e.getMessage());
+            System.err.println("Loi ghi file " + fileName + ": " + e.getMessage());
             return false;
         }
     }
@@ -69,7 +69,7 @@ public class XuLyDuLieu{
             return danhSach != null ? danhSach : new ArrayList<>();
 
         } catch (IOException e) {
-            System.err.println("Loi đoc/khoi phuc file " + fileName + ": " + e.getMessage());
+            System.err.println("Loi doc/khoi phuc file " + fileName + ": " + e.getMessage());
             return new ArrayList<>();
         }
     }

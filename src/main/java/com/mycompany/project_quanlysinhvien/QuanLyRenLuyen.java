@@ -1,13 +1,5 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.mycompany.project_quanlysinhvien;
 
-/**
- *
- * @author LENOVO
- */
 import java.util.ArrayList;
 import java.util.List;
 
@@ -19,22 +11,18 @@ public class QuanLyRenLuyen {
     private final String FILE_DIEM_RL = "diemrenluyen_data";
     private final String FILE_HOAT_DONG = "hoatdong_data";
     
-    // Các lớp phụ thuộc
     private XuLyDuLieu xuLyDuLieu;
     private DichVuTinhDiem dichVuTinhDiem;
     private QuanLySinhVien quanLySinhVien; 
 
-    // Constructor: Nhận các phụ thuộc và tải dữ liệu
     public QuanLyRenLuyen(XuLyDuLieu xuLyDuLieu, DichVuTinhDiem dichVuTinhDiem, QuanLySinhVien quanLySinhVien) {
         this.xuLyDuLieu = xuLyDuLieu;
         this.dichVuTinhDiem = dichVuTinhDiem;
         this.quanLySinhVien = quanLySinhVien;
         
-        // Tải dữ liệu điểm rèn luyện
         this.danhSachDiemRL = (List<DiemRenLuyen>) xuLyDuLieu.docDuLieu(FILE_DIEM_RL, DiemRenLuyen.class);
         if (this.danhSachDiemRL == null) this.danhSachDiemRL = new ArrayList<>();
 
-        // Tải dữ liệu hoạt động
         this.danhSachHoatDong = (List<HoatDongNgoaiKhoa>) xuLyDuLieu.docDuLieu(FILE_HOAT_DONG, HoatDongNgoaiKhoa.class);
         if (this.danhSachHoatDong == null) this.danhSachHoatDong = new ArrayList<>();
     }
@@ -44,28 +32,84 @@ public class QuanLyRenLuyen {
         xuLyDuLieu.luuDuLieu(danhSachHoatDong, FILE_HOAT_DONG);
     }
 
-    // ---------------------- LOGIC RÈN LUYỆN -----------------------
-    
-   
-     // Ghi nhận một hoạt động ngoại khóa mới.
+    // ---------------------- CRUD HOẠT ĐỘNG -----------------------
     
     public void themHoatDong(HoatDongNgoaiKhoa hoatDong) {
         if (quanLySinhVien.timKiemTheoMa(hoatDong.getMaSinhVien()) != null) {
-            
-            // Tính toán điểm cộng ngay khi thêm hoạt động (sử dụng DichVuTinhDiem)
             int diemCong = dichVuTinhDiem.tinhDiemCongHoatDong(hoatDong);
             hoatDong.setDiemCong(diemCong); 
             
             danhSachHoatDong.add(hoatDong);
             luuDuLieu();
-        } else {
-            System.err.println("Không tìm thấy sinh viên để thêm hoạt động.");
         }
     }
     
+    public boolean xoaHoatDong(String maHD) {
+        for (int i = 0; i < danhSachHoatDong.size(); i++) {
+            if (danhSachHoatDong.get(i).getMaHoatDong().equalsIgnoreCase(maHD)) {
+                danhSachHoatDong.remove(i);
+                luuDuLieu();
+                return true;
+            }
+        }
+        return false;
+    }
     
-     // Tính tổng điểm cộng từ hoạt động ngoại khóa trong một kỳ.
-     
+    // ---------------------- CRUD ĐIỂM RÈN LUYỆN -----------------------
+    
+    public boolean themDiemRenLuyen(DiemRenLuyen diemRL) {
+        // Kiểm tra xem điểm rèn luyện đã tồn tại chưa
+        for (DiemRenLuyen drl : danhSachDiemRL) {
+            if (drl.getMaSinhVien().equals(diemRL.getMaSinhVien()) && 
+                drl.getMaHocKy().equals(diemRL.getMaHocKy())) {
+                return false;
+            }
+        }
+        
+        danhSachDiemRL.add(diemRL);
+        luuDuLieu();
+        return true;
+    }
+    
+    public boolean suaDiemRenLuyen(String maSV, String maHK, DiemRenLuyen diemRLMoi) {
+        for (int i = 0; i < danhSachDiemRL.size(); i++) {
+            DiemRenLuyen drl = danhSachDiemRL.get(i);
+            if (drl.getMaSinhVien().equals(maSV) && drl.getMaHocKy().equals(maHK)) {
+                diemRLMoi.setMaDiemRL(drl.getMaDiemRL());
+                danhSachDiemRL.set(i, diemRLMoi);
+                luuDuLieu();
+                return true;
+            }
+        }
+        return false;
+    }
+    
+    public boolean xoaDiemRenLuyen(String maDRL) {
+        for (int i = 0; i < danhSachDiemRL.size(); i++) {
+            if (danhSachDiemRL.get(i).getMaDiemRL().equalsIgnoreCase(maDRL)) {
+                danhSachDiemRL.remove(i);
+                luuDuLieu();
+                return true;
+            }
+        }
+        return false;
+    }
+    
+    public DiemRenLuyen timDiemRenLuyen(String maSV, String maHK) {
+        for (DiemRenLuyen drl : danhSachDiemRL) {
+            if (drl.getMaSinhVien().equalsIgnoreCase(maSV) && 
+                drl.getMaHocKy().equalsIgnoreCase(maHK) &&
+                drl.isLaKetQuaCuoiCung()) {
+                return drl;
+            }
+        }
+        return null;
+    }
+    
+    public List<DiemRenLuyen> layTatCaDiemRenLuyen() {
+        return danhSachDiemRL;
+    }
+    
     public int tinhTongDiemCongHoatDong(String maSV, String maHK) {
         int tongDiem = 0;
         for (HoatDongNgoaiKhoa hd : danhSachHoatDong) {
@@ -76,5 +120,16 @@ public class QuanLyRenLuyen {
         return tongDiem;
     }
     
+    // Getter methods
+    public List<HoatDongNgoaiKhoa> getDanhSachHoatDong() {
+        return danhSachHoatDong;
+    }
+    
+    public List<DiemRenLuyen> getDanhSachDiemRL() {
+        return danhSachDiemRL;
+    }
+    
+    public int getSoLuongHoatDong() {
+        return danhSachHoatDong.size();
+    }
 }
-     // Tính tổng điểm rèn luyện cuối cùng cho một sinh viên trong một kỳ.
