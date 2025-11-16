@@ -11,17 +11,13 @@ package com.mycompany.project_quanlysinhvien;
 import java.util.List;
 import java.util.Map;
 
-public interface IBaoCao {
+public interface IBaoCao<T> {
 
-    //Tạo chuỗi báo cáo bảng điểm toàn khóa của một sinh viên
-    public String taoBaoCaoKetQuaHocTap(String maSV);
+    public String taoBaoCaoKetQua(String maID);
 
-    // Thống kê số lượng sinh viên theo từng loại học lực trong một kỳ.
-    public Map<String, Integer> thongKeXepLoaiHocLuc(String maHK);
+    public Map<String, Integer> thongKeXepLoai(String maID);
 
-    // Liệt kê danh sách sinh viên đang trong diện cảnh báo học vụ. 
-    public List<SinhVien> lietKeSinhVienCanhBao();
-
-    // Xuất nội dung báo cáo ra file (ví dụ: .txt hoặc .csv). 
+    public List<T> lietKeCanhBao();
+ 
     public boolean xuatFileBaoCao(String noiDungBaoCao, String tenFile);
 }

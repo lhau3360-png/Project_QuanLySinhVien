@@ -1,90 +1,202 @@
 [
   {
-    "maDiemRL": "DRL2021_SV001",
+    "maDiemRL": "DRL001",
     "maSinhVien": "SV001",
     "maHocKy": "HK12021",
-    "tongDiem": 85,
-    "xepLoai": "Tốt",
+    "tongDiem": 15,
+    "xepLoai": "Yếu",
     "laKetQuaCuoiCung": true
   },
   {
-    "maDiemRL": "DRL2022_SV001",
+    "maDiemRL": "DRL002",
+    "maSinhVien": "SV001",
+    "maHocKy": "HK22021",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL003",
     "maSinhVien": "SV001",
     "maHocKy": "HK22022",
-    "tongDiem": 90,
-    "xepLoai": "Xuất sắc",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
     "laKetQuaCuoiCung": true
   },
   {
-    "maDiemRL": "DRL2023_SV004",
+    "maDiemRL": "DRL004",
+    "maSinhVien": "SV002",
+    "maHocKy": "HK22021",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL005",
+    "maSinhVien": "SV003",
+    "maHocKy": "HK12021",
+    "tongDiem": 10,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL006",
+    "maSinhVien": "SV004",
+    "maHocKy": "HK12022",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL007",
     "maSinhVien": "SV004",
     "maHocKy": "HK12023",
-    "tongDiem": 65,
-    "xepLoai": "Khá",
+    "tongDiem": 10,
+    "xepLoai": "Yếu",
     "laKetQuaCuoiCung": true
   },
   {
-    "maDiemRL": "DRL2021_SV005",
+    "maDiemRL": "DRL008",
     "maSinhVien": "SV005",
     "maHocKy": "HK12021",
-    "tongDiem": 95,
-    "xepLoai": "Xuất sắc",
+    "tongDiem": 20,
+    "xepLoai": "Yếu",
     "laKetQuaCuoiCung": true
   },
   {
-    "maDiemRL": "DRL2022_SV006",
-    "maSinhVien": "SV006",
-    "maHocKy": "HK22022",
-    "tongDiem": 70,
-    "xepLoai": "Khá",
+    "maDiemRL": "DRL009",
+    "maSinhVien": "SV005",
+    "maHocKy": "HK12024",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
     "laKetQuaCuoiCung": true
   },
   {
-    "maDiemRL": "DRL2023_SV008",
+    "maDiemRL": "DRL010",
+    "maSinhVien": "SV007",
+    "maHocKy": "HK22021",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL011",
     "maSinhVien": "SV008",
     "maHocKy": "HK12023",
-    "tongDiem": 92,
-    "xepLoai": "Xuất sắc",
+    "tongDiem": 20,
+    "xepLoai": "Yếu",
     "laKetQuaCuoiCung": true
   },
   {
-    "maDiemRL": "DRL2022_SV010",
+    "maDiemRL": "DRL012",
+    "maSinhVien": "SV008",
+    "maHocKy": "HK22023",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL013",
+    "maSinhVien": "SV009",
+    "maHocKy": "HK12022",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL014",
+    "maSinhVien": "SV010",
+    "maHocKy": "HK12024",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL015",
     "maSinhVien": "SV010",
     "maHocKy": "HK22022",
-    "tongDiem": 80,
-    "xepLoai": "Tốt",
+    "tongDiem": 15,
+    "xepLoai": "Yếu",
     "laKetQuaCuoiCung": true
   },
   {
-    "maDiemRL": "DRL2024_SV001_S",
-    "maSinhVien": "SV001",
-    "maHocKy": "HK12024",
-    "tongDiem": 88,
-    "xepLoai": "Tốt",
-    "laKetQuaCuoiCung": false
-  },
-  {
-    "maDiemRL": "DRL2024_SV001_C",
-    "maSinhVien": "SV001",
-    "maHocKy": "HK12024",
-    "tongDiem": 89,
-    "xepLoai": "Tốt",
+    "maDiemRL": "DRL016",
+    "maSinhVien": "SV010",
+    "maHocKy": "HK22023",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
     "laKetQuaCuoiCung": true
   },
   {
-    "maDiemRL": "DRL2024_SV002",
-    "maSinhVien": "SV002",
-    "maHocKy": "HK22024",
-    "tongDiem": 85,
-    "xepLoai": "Tốt",
-    "laKetQuaCuoiCung": true
-  },
-  {
-    "maDiemRL": "DRL_2021_SV011",
+    "maDiemRL": "DRL017",
     "maSinhVien": "SV011",
+    "maHocKy": "HK22022",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL018",
+    "maSinhVien": "SV012",
+    "maHocKy": "HK12020",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL019",
+    "maSinhVien": "SV013",
+    "maHocKy": "HK12023",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL020",
+    "maSinhVien": "SV014",
+    "maHocKy": "HK12024",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL021",
+    "maSinhVien": "SV015",
     "maHocKy": "HK12021",
-    "tongDiem": 69,
-    "xepLoai": "Xuất sắc",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL022",
+    "maSinhVien": "SV016",
+    "maHocKy": "HK22023",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL023",
+    "maSinhVien": "SV017",
+    "maHocKy": "HK12022",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL024",
+    "maSinhVien": "SV019",
+    "maHocKy": "HK12021",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
+    "laKetQuaCuoiCung": true
+  },
+  {
+    "maDiemRL": "DRL025",
+    "maSinhVien": "SV020",
+    "maHocKy": "HK12022",
+    "tongDiem": 5,
+    "xepLoai": "Yếu",
     "laKetQuaCuoiCung": true
   }
 ]

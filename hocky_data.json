@@ -1,0 +1,72 @@
+[
+  {
+    "maHocKy": "HK12020",
+    "namHoc": 2020,
+    "sttHocKy": 1,
+    "ngayBatDau": "2020-09-01",
+    "ngayKetThuc": "2020-12-31"
+  },
+  {
+    "maHocKy": "HK12021",
+    "namHoc": 2021,
+    "sttHocKy": 1,
+    "ngayBatDau": "2021-09-01",
+    "ngayKetThuc": "2021-12-31"
+  },
+  {
+    "maHocKy": "HK22021",
+    "namHoc": 2021,
+    "sttHocKy": 2,
+    "ngayBatDau": "2022-02-01",
+    "ngayKetThuc": "2022-05-31"
+  },
+  {
+    "maHocKy": "HK12022",
+    "namHoc": 2022,
+    "sttHocKy": 1,
+    "ngayBatDau": "2022-09-01",
+    "ngayKetThuc": "2022-12-31"
+  },
+  {
+    "maHocKy": "HK22022",
+    "namHoc": 2022,
+    "sttHocKy": 2,
+    "ngayBatDau": "2023-02-01",
+    "ngayKetThuc": "2023-05-31"
+  },
+  {
+    "maHocKy": "HK12023",
+    "namHoc": 2023,
+    "sttHocKy": 1,
+    "ngayBatDau": "2023-09-01",
+    "ngayKetThuc": "2023-12-31"
+  },
+  {
+    "maHocKy": "HK22023",
+    "namHoc": 2023,
+    "sttHocKy": 2,
+    "ngayBatDau": "2024-02-01",
+    "ngayKetThuc": "2024-05-31"
+  },
+  {
+    "maHocKy": "HK12024",
+    "namHoc": 2024,
+    "sttHocKy": 1,
+    "ngayBatDau": "2024-09-01",
+    "ngayKetThuc": "2024-12-31"
+  },
+  {
+    "maHocKy": "HK12025",
+    "namHoc": 2025,
+    "sttHocKy": 1,
+    "ngayBatDau": "2025-09-01",
+    "ngayKetThuc": "2025-12-31"
+  },
+  {
+    "maHocKy": "HK22025",
+    "namHoc": 2025,
+    "sttHocKy": 2,
+    "ngayBatDau": "2026-02-01",
+    "ngayKetThuc": "2026-05-31"
+  }
+]

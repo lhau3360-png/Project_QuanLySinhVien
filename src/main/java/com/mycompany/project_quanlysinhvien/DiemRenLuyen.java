@@ -36,11 +36,11 @@ public class DiemRenLuyen{
     // ------------------- LOGIC & HIỂN THỊ --------------------
 
     public void hienThiKetQua() {
-        System.out.println("Ma ĐRL: " + maDiemRL + 
+        System.out.println("Ma DRL: " + maDiemRL + 
                            " | Ky: " + maHocKy + 
                            " | Điem: " + tongDiem + 
                            " | Xep loai: " + xepLoai +
-                           (laKetQuaCuoiCung ? " (Chinh thuc)" : " (So bo)"));
+                           (laKetQuaCuoiCung ? " (Chinh thuc)" : " (Chua chot)"));
     }
     
     // ------------------- GETTER & SETTER --------------------

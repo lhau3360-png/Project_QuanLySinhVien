@@ -1,33 +1,14 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.mycompany.project_quanlysinhvien;
 
-/**
- *
- * @author LENOVO
- */
 import java.util.List;
 
-/**
- * Lớp chứa các dịch vụ logic nghiệp vụ liên quan đến tính toán điểm số,
- * đảm bảo nguyên tắc Đơn trách nhiệm (SRP).
- */
 public class DichVuTinhDiem {
 
     // -------------------------------------------------------------------
     //         1. LOGIC TÍNH GPA HỌC TẬP
     // -------------------------------------------------------------------
 
-    /**
-     * Tính Điểm Trung bình Tích lũy (Cumulative GPA) từ danh sách kết quả học tập.
-     * Cần tham chiếu đến QuanLyHocPhan để lấy số tín chỉ.
-     * * @param danhSachKetQua Danh sách các đối tượng KetQuaHocTap
-     * @param quanLyHocPhan Đối tượng quản lý Học phần (Dependency Injection)
-     * @return Điểm GPA tích lũy
-     */
-    public double tinhGPATichLuy(List<KetQuaHocTap> danhSachKetQua, QuanLyHocPhan quanLyHocPhan) {
+    public double tinhGPA(List<KetQuaHocTap> danhSachKetQua, QuanLyHocPhan quanLyHocPhan) {
         if (danhSachKetQua == null || danhSachKetQua.isEmpty()) {
             return 0.0;
         }
@@ -46,21 +27,32 @@ public class DichVuTinhDiem {
                 tongTinChiTichLuy += tinChi;
             }
         }
-
         return tongTinChiTichLuy > 0 ? tongDiemNhanTinChi / tongTinChiTichLuy : 0.0;
     }
 
-
+    public double tinhDiemTongKet(double diemThanhPhan, double diemCuoiKy) {
+        double tongKet = (diemThanhPhan * 0.4) + (diemCuoiKy * 0.6);
+        
+        // Cập nhật thuộc tính diemHe10 (Làm tròn 2 chữ số thập phân)
+        tongKet = Math.round(tongKet * 100.0) / 100.0; 
+        
+        return tongKet;
+    }
+    
     public double quyDoiThang4(double diemHe10) {
-        if (diemHe10 >= 9.0) return 4.0;
-        if (diemHe10 >= 8.0) return 3.5;
+        if (diemHe10 >= 8.5) return 4.0;
         if (diemHe10 >= 7.0) return 3.0;
-        if (diemHe10 >= 6.0) return 2.5;
-        if (diemHe10 >= 5.0) return 2.0;
+        if (diemHe10 >= 5.5) return 2.0;
+        if (diemHe10 >= 4.0) return 1.0;
         return 0.0;
     }
     
-
+    // PHƯƠNG THỨC MỚI: Xác định kết quả Đạt/Không đạt
+    public String xacDinhKetQua(double diemHe10, double diemHe4) {
+        // Điều kiện: hệ 4 > 1.0 HOẶC hệ 10 > 4.0
+        return (diemHe4 > 1.0 || diemHe10 > 4.0) ? "Đạt" : "Không đạt";
+    }
+    
     public String xepLoaiHocLuc(double gpa) {
         if (gpa >= 3.6) return "Xuat sac";
         if (gpa >= 3.2) return "Gioi";
@@ -68,7 +60,7 @@ public class DichVuTinhDiem {
         if (gpa >= 2.0) return "Trung binh";
         return "Yeu";
     }
-
+    
     // LOGIC TÍNH ĐIỂM RÈN LUYỆN (Training Score)
     public int tinhDiemCongHoatDong(HoatDongNgoaiKhoa hoatDong) {
         int diemCong = 0;
@@ -84,5 +76,13 @@ public class DichVuTinhDiem {
             diemCong = 5; // Thành viên thường
         }
         return diemCong;
+    }
+    
+    public String xepLoaiRenLuyen(int diemRL) {
+        if (diemRL >= 90) return "Xuat sac";
+        if (diemRL >= 80) return "Tot";
+        if (diemRL >= 70) return "Kha";
+        if (diemRL >= 60) return "Trung binh";
+        return "Yeu";
     }
 }

@@ -56,7 +56,7 @@ public class QuanLySinhVien implements IQuanLy<SinhVien> {
                 return true;
             }
         }
-        System.out.println("Loi: Khong tim thay ma sinh vien de sua.");
+        System.out.println("Loi: ma sinh vien khong ton tai.");
         return false;
     }
     
@@ -65,11 +65,11 @@ public class QuanLySinhVien implements IQuanLy<SinhVien> {
         SinhVien sv = timKiemTheoMa(maSV);
         if (sv != null) {
             danhSachSinhVien.remove(sv);
-            soLuongSinhVien--; // Cập nhật thuộc tính static
+            soLuongSinhVien--;
             luuDuLieu();
             return true;
         }
-        System.out.println("Loi: Khong tim thay ma sinh vien de xoa.");
+        System.out.println("Loi: ma sinh vien khong ton tai.");
         return false;
     }
 
@@ -88,11 +88,8 @@ public class QuanLySinhVien implements IQuanLy<SinhVien> {
         return danhSachSinhVien;
     }
 
-    // ---------------------- ĐA HÌNH & NGHIỆP VỤ RIÊNG -----------------------
+    // ---------------------- NGHIỆP VỤ RIÊNG -----------------------
 
-    /**
-     * Tìm kiếm sinh viên theo Tên (Đa hình - Overloading).
-     */
     public List<SinhVien> timKiemTheoTen(String hoTen) {
         List<SinhVien> ketQua = new ArrayList<>();
         for (SinhVien sv : danhSachSinhVien) {

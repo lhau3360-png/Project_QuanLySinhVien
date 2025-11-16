@@ -35,7 +35,7 @@ public class QuanLyHocPhan implements IQuanLy<HocPhan> {
     @Override
     public boolean them(HocPhan hp) {
         if (timKiemTheoMa(hp.getMaHocPhan()) != null) {
-            System.out.println("Lỗi: Ma hoc phan da ton tai.");
+            System.out.println("Loi: ma hoc phan da ton tai.");
             return false;
         }
         danhSachHocPhan.add(hp);

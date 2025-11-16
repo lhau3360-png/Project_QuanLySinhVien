@@ -58,7 +58,7 @@
     "maSinhVien": "SV004",
     "maHocKy": "HK12023",
     "tenCLB": "Hội Sinh viên",
-    "viTri": "Thành viên BCH",
+    "viTri": "Thành viên chap hanh",
     "thoiGianThamGia": 5,
     "diemCong": 10
   },
@@ -88,5 +88,185 @@
     "viTri": "Thành viên",
     "thoiGianThamGia": 1,
     "diemCong": 5
+  },
+  {
+    "maHoatDong": "HD011",
+    "maSinhVien": "SV001",
+    "maHocKy": "HK22021",
+    "tenCLB": "CLB Tiếng Anh",
+    "viTri": "Phó ban",
+    "thoiGianThamGia": 8,
+    "diemCong": 15
+  },
+  {
+    "maHoatDong": "HD012",
+    "maSinhVien": "SV002",
+    "maHocKy": "HK22021",
+    "tenCLB": "CLB Lập trình",
+    "viTri": "Ban chủ nhiệm",
+    "thoiGianThamGia": 6,
+    "diemCong": 20
+  },
+  {
+    "maHoatDong": "HD013",
+    "maSinhVien": "SV003",
+    "maHocKy": "HK12021",
+    "tenCLB": "Hội Thanh niên",
+    "viTri": "Thành viên",
+    "thoiGianThamGia": 2,
+    "diemCong": 5
+  },
+  {
+    "maHoatDong": "HD014",
+    "maSinhVien": "SV004",
+    "maHocKy": "HK12022",
+    "tenCLB": "Hội Sinh viên",
+    "viTri": "Thành viên chap hanh",
+    "thoiGianThamGia": 10,
+    "diemCong": 10
+  },
+  {
+    "maHoatDong": "HD015",
+    "maSinhVien": "SV005",
+    "maHocKy": "HK12024",
+    "tenCLB": "CLB Tình nguyện",
+    "viTri": "Thành viên chap hanh",
+    "thoiGianThamGia": 9,
+    "diemCong": 10
+  },
+  {
+    "maHoatDong": "HD016",
+    "maSinhVien": "SV006",
+    "maHocKy": "HK12025",
+    "tenCLB": "CLB Sách & Hành động",
+    "viTri": "Ban chủ nhiệm",
+    "thoiGianThamGia": 6,
+    "diemCong": 20
+  },
+  {
+    "maHoatDong": "HD017",
+    "maSinhVien": "SV007",
+    "maHocKy": "HK22021",
+    "tenCLB": "CLB Marketing",
+    "viTri": "Tình nguyện viên",
+    "thoiGianThamGia": 3,
+    "diemCong": 5
+  },
+  {
+    "maHoatDong": "HD018",
+    "maSinhVien": "SV008",
+    "maHocKy": "HK22023",
+    "tenCLB": "Đội Văn nghệ",
+    "viTri": "Thành viên",
+    "thoiGianThamGia": 3,
+    "diemCong": 5
+  },
+  {
+    "maHoatDong": "HD019",
+    "maSinhVien": "SV009",
+    "maHocKy": "HK12022",
+    "tenCLB": "CLB Tình nguyện",
+    "viTri": "Thành viên chap hanh",
+    "thoiGianThamGia": 9,
+    "diemCong": 10
+  },
+  {
+    "maHoatDong": "HD020",
+    "maSinhVien": "SV010",
+    "maHocKy": "HK22023",
+    "tenCLB": "CLB Tình nguyện",
+    "viTri": "Thành viên",
+    "thoiGianThamGia": 2,
+    "diemCong": 5
+  },
+  {
+    "maHoatDong": "HD021",
+    "maSinhVien": "SV011",
+    "maHocKy": "HK22022",
+    "tenCLB": "CLB Tình nguyện",
+    "viTri": "Trưởng nhóm",
+    "thoiGianThamGia": 6,
+    "diemCong": 15
+  },
+  {
+    "maHoatDong": "HD022",
+    "maSinhVien": "SV012",
+    "maHocKy": "HK12020",
+    "tenCLB": "CLB Lập trình",
+    "viTri": "Thành viên",
+    "thoiGianThamGia": 4,
+    "diemCong": 5
+  },
+  {
+    "maHoatDong": "HD023",
+    "maSinhVien": "SV013",
+    "maHocKy": "HK12023",
+    "tenCLB": "CLB Marketing",
+    "viTri": "Thành viên chap hanh",
+    "thoiGianThamGia": 6,
+    "diemCong": 10
+  },
+  {
+    "maHoatDong": "HD024",
+    "maSinhVien": "SV014",
+    "maHocKy": "HK12024",
+    "tenCLB": "CLB Sách & Hành động",
+    "viTri": "Tình nguyện viên",
+    "thoiGianThamGia": 5,
+    "diemCong": 5
+  },
+  {
+    "maHoatDong": "HD025",
+    "maSinhVien": "SV015",
+    "maHocKy": "HK12021",
+    "tenCLB": "CLB Tình nguyện",
+    "viTri": "Ban chủ nhiệm",
+    "thoiGianThamGia": 4,
+    "diemCong": 20
+  },
+  {
+    "maHoatDong": "HD026",
+    "maSinhVien": "SV016",
+    "maHocKy": "HK22023",
+    "tenCLB": "CLB Tình nguyện",
+    "viTri": "Thành viên chap hanh",
+    "thoiGianThamGia": 10,
+    "diemCong": 10
+  },
+  {
+    "maHoatDong": "HD027",
+    "maSinhVien": "SV017",
+    "maHocKy": "HK12022",
+    "tenCLB": "Đội Văn nghệ",
+    "viTri": "Thành viên chap hanh",
+    "thoiGianThamGia": 4,
+    "diemCong": 10
+  },
+  {
+    "maHoatDong": "HD028",
+    "maSinhVien": "SV018",
+    "maHocKy": "HK12025",
+    "tenCLB": "Đội thể thao",
+    "viTri": "Trưởng ban",
+    "thoiGianThamGia": 3,
+    "diemCong": 20
+  },
+  {
+    "maHoatDong": "HD029",
+    "maSinhVien": "SV019",
+    "maHocKy": "HK12021",
+    "tenCLB": "CLB Tình nguyện",
+    "viTri": "Tình nguyện viên",
+    "thoiGianThamGia": 8,
+    "diemCong": 5
+  },
+  {
+    "maHoatDong": "HD030",
+    "maSinhVien": "SV020",
+    "maHocKy": "HK12022",
+    "tenCLB": "Đội thể thao",
+    "viTri": "Phó ban",
+    "thoiGianThamGia": 6,
+    "diemCong": 15
   }
 ]

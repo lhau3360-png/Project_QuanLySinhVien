@@ -27,9 +27,9 @@ public abstract class Nguoi {
         this.email = email;
     }
     public void hienThiThongTinCoBan() {
-        System.out.println("So can cuoc cong dan: " + getCCCD() + " | Tên: " + getHoTen());
+        System.out.println("So can cuoc cong dan: " + getCCCD() + " | Ten: " + getHoTen());
         System.out.println("Dia chi: " + getDiaChi());
-        System.out.println("Lien he: SĐT: " + getSoDienThoai() + " | Email: " + getEmail());
+        System.out.println("Lien he: SDT: " + getSoDienThoai() + " | Email: " + getEmail());
     }
     // Hàm kế thừa
     public abstract void hienThiThongTinChuyenBiet();

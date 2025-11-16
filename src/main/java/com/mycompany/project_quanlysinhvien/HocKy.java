@@ -14,11 +14,11 @@ public class HocKy {
     
     private String maHocKy;
     private int namHoc;
-    private int sttHocKy; // Số thứ tự học kỳ (1, 2, 3)
+    private int sttHocKy; 
     private LocalDate ngayBatDau;
     private LocalDate ngayKetThuc;
 
-    // Constructor 
+        // Constructor 
     public HocKy(String maHocKy, int namHoc, int sttHocKy, LocalDate ngayBatDau, LocalDate ngayKetThuc) {
         this.maHocKy = maHocKy;
         this.namHoc = namHoc;
@@ -27,13 +27,19 @@ public class HocKy {
         this.ngayKetThuc = ngayKetThuc;
     }
 
-    // Phương thức logic: Lấy tên đầy đủ
-    public String layTenDayDu() {
-        return "Học kỳ " + this.getSttHocKy() + " năm học " + this.getNamHoc();
+    // Phương thức logic mới: Kiểm tra Học kỳ đã kết thúc chưa
+    public boolean daKetThuc() {
+        // Học kỳ được coi là kết thúc nếu ngày kết thúc đã qua ngày hiện tại
+        return LocalDate.now().isAfter(ngayKetThuc); 
     }
-
-
-    public String getMaHocKy() { 
+    
+    // Phương thức logic mới: Kiểm tra đang diễn ra
+    public boolean dangDienRa() {
+        LocalDate homNay = LocalDate.now();
+        // Đang diễn ra nếu hôm nay nằm giữa ngày bắt đầu và ngày kết thúc (bao gồm cả biên)
+        return !homNay.isBefore(ngayBatDau) && !homNay.isAfter(ngayKetThuc); 
+    }
+        public String getMaHocKy() { 
         return maHocKy; 
     }
     public void setMaHocKy(String maHocKy) { 

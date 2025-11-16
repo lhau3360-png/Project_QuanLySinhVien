@@ -1,27 +1,21 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.mycompany.project_quanlysinhvien;
 
-/**
- *
- * @author LENOVO
- */
 public class KetQuaHocTap {
-    private String maSinhVien; // Tham chiếu đến SinhVien
-    private String maHocPhan; // Tham chiếu đến HocPhan
-    private String maHocKy; // Tham chiếu đến HocKy
-    private double diemThanhPhan; 
+    private String maKetQua;
+    private String maSinhVien;
+    private String maHocPhan;
+    private String maHocKy;
+    private double diemThanhPhan;
     private double diemCuoiKy;
     private double diemHe10;
-    private double diemHe4; 
-    private String ketQua; 
+    private double diemHe4;
+    private String ketQua;
 
-    // Constructor
-    public KetQuaHocTap(String maSinhVien, String maHocPhan, String maHocKy, 
+    // Constructor đầy đủ
+    public KetQuaHocTap(String maKetQua, String maSinhVien, String maHocPhan, String maHocKy, 
                         double diemThanhPhan, double diemCuoiKy, double diemHe10, 
                         double diemHe4, String ketQua) {
+        this.maKetQua = maKetQua;
         this.maSinhVien = maSinhVien;
         this.maHocPhan = maHocPhan;
         this.maHocKy = maHocKy;
@@ -32,18 +26,18 @@ public class KetQuaHocTap {
         this.ketQua = ketQua;
     }
     
+    // THÊM CONSTRUCTOR KHÔNG THAM SỐ cho Gson
+    public KetQuaHocTap() {
+        // Constructor mặc định cho Gson
+    }
+    
     // Phương thức hiển thị
     public void hienThiKetQua() {
         System.out.println("Hoc phan: " + maHocPhan + " | Diem 10: " + String.format("%.1f", diemHe10) + " | Điểm 4: " + diemHe4);
     }
-    public double tinhDiemTongKet() {
-        double tongKet = (this.diemThanhPhan * 0.4) + (this.diemCuoiKy * 0.6);
-        
-        // Cập nhật thuộc tính diemHe10 (Làm tròn 2 chữ số thập phân)
-        this.diemHe10 = Math.round(tongKet * 100.0) / 100.0; 
-        
-        return this.diemHe10;
-    }
+
+    public String getMaKetQua() { return maKetQua; }
+    public void setMaKetQua(String makq) { this.maKetQua = makq; }
     
     public String getMaSinhVien() { return maSinhVien; }
     public void setMaSinhVien(String maSinhVien) { this.maSinhVien = maSinhVien; }

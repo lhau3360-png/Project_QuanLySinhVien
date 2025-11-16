@@ -16,7 +16,6 @@ import com.google.gson.JsonSerializer;
 import java.io.*;
 import java.lang.reflect.Type;
 import java.time.LocalDate;
-import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.List;
@@ -27,10 +26,7 @@ public class XuLyDuLieu{
     private final Gson gson = new GsonBuilder()
                                 .setPrettyPrinting() 
                                 // Đăng ký Adapter cho LocalDate (Ngày)
-                                .registerTypeAdapter(LocalDate.class, new LocalDateAdapter())
-                                // Đăng ký Adapter cho LocalDateTime (Ngày và Giờ)
-                                .registerTypeAdapter(LocalDateTime.class, new LocalDateTimeAdapter()) 
-                                .create(); 
+                                .registerTypeAdapter(LocalDate.class, new LocalDateAdapter()).create(); 
 
     // -------------------------------------------------------------------
     // 1. PHƯƠNG THỨC LƯU DỮ LIỆU (Serialization)
@@ -93,24 +89,6 @@ public class XuLyDuLieu{
         @Override
         public LocalDate deserialize(com.google.gson.JsonElement json, java.lang.reflect.Type typeOfT, com.google.gson.JsonDeserializationContext context) throws com.google.gson.JsonParseException {
             return LocalDate.parse(json.getAsString(), FORMATTER);
-        }
-    }
-
-    /**
-     * Adapter cho LocalDateTime (Thời gian giao dịch)
-     */
-    private static class LocalDateTimeAdapter implements JsonSerializer<LocalDateTime>, JsonDeserializer<LocalDateTime> {
-        // Định dạng ngày giờ chuẩn ISO
-        private static final DateTimeFormatter FORMATTER = DateTimeFormatter.ISO_LOCAL_DATE_TIME;
-
-        @Override
-        public com.google.gson.JsonElement serialize(LocalDateTime dateTime, java.lang.reflect.Type typeOfSrc, com.google.gson.JsonSerializationContext context) {
-            return new com.google.gson.JsonPrimitive(dateTime.format(FORMATTER));
-        }
-
-        @Override
-        public LocalDateTime deserialize(com.google.gson.JsonElement json, java.lang.reflect.Type typeOfT, com.google.gson.JsonDeserializationContext context) throws com.google.gson.JsonParseException {
-            return LocalDateTime.parse(json.getAsString(), FORMATTER);
         }
     }
 }

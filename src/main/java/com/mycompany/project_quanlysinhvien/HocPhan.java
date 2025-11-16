@@ -27,7 +27,7 @@ public class HocPhan {
 
     // Phương thức hiển thị chi tiết (ví dụ)
     public void hienThiChiTiet() {
-        System.out.println("Mã HP: " + this.getMaHocPhan() + " | Tên: " + this.getTenHocPhan() + " | TC: " + this.getSoTinChi());
+        System.out.println("Ma HP: " + this.getMaHocPhan() + " | Ten: " + this.getTenHocPhan() + " | TC: " + this.getSoTinChi());
     }
 
     public String getMaHocPhan() { 

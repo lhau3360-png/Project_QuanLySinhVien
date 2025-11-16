@@ -15,7 +15,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.HashMap;
 
-public class BaoCaoThongTin implements IBaoCao {
+public class BaoCaoSinhVien implements IBaoCao {
     
     private QuanLySinhVien quanLySinhVien;
     private QuanLyHocVu quanLyHocVu;
@@ -23,7 +23,7 @@ public class BaoCaoThongTin implements IBaoCao {
     private XuLyDuLieu xuLyDuLieu; 
 
     // Constructor
-    public BaoCaoThongTin(QuanLySinhVien qlsv, QuanLyHocVu qlhv, DichVuTinhDiem dvtd, XuLyDuLieu xldl) {
+    public BaoCaoSinhVien(QuanLySinhVien qlsv, QuanLyHocVu qlhv, DichVuTinhDiem dvtd, XuLyDuLieu xldl) {
         this.quanLySinhVien = qlsv;
         this.quanLyHocVu = qlhv;
         this.dichVuTinhDiem = dvtd;
@@ -31,7 +31,7 @@ public class BaoCaoThongTin implements IBaoCao {
     }
 
     @Override
-    public String taoBaoCaoKetQuaHocTap(String maSV) {
+    public String taoBaoCaoKetQua(String maSV) {
         SinhVien sv = quanLySinhVien.timKiemTheoMa(maSV);
         if (sv == null) return "Khong tim thay sinh vien có ma: " + maSV;
 
@@ -49,7 +49,7 @@ public class BaoCaoThongTin implements IBaoCao {
     }
 
     @Override
-    public Map<String, Integer> thongKeXepLoaiHocLuc(String maHK) {
+    public Map<String, Integer> thongKeXepLoai(String maHK) {
         Map<String, Integer> thongKe = new HashMap<>();
         thongKe.put("Xuat sac", 0);
         thongKe.put("Gioi", 0);
@@ -68,7 +68,7 @@ public class BaoCaoThongTin implements IBaoCao {
     }
 
     @Override
-    public List<SinhVien> lietKeSinhVienCanhBao() {
+    public List<SinhVien> lietKeCanhBao() {
         return quanLySinhVien.lietKeSinhVienCanhBao();
     }
 
@@ -79,10 +79,10 @@ public class BaoCaoThongTin implements IBaoCao {
         try (PrintWriter writer = new PrintWriter(new FileWriter(duongDanFile))) {          
             // Ghi toàn bộ chuỗi nội dung báo cáo vào file
             writer.print(noiDungBaoCao);         
-            System.out.println("-> [SUCCESS] Đã xuất báo cáo thành công ra file: " + duongDanFile);
+            System.out.println("-> [SUCCESS] Da xuat bao cao thanh cong ra file: " + duongDanFile);
             return true;         
         } catch (IOException e) {
-            System.err.println("-> [ERROR] Lỗi khi xuất báo cáo ra file " + duongDanFile + ": " + e.getMessage());
+            System.err.println("-> [ERROR] Loi khi xuat bao cao ra file " + duongDanFile + ": " + e.getMessage());
             return false;
         }
     }
